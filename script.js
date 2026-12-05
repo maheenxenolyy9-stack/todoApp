@@ -1,5 +1,5 @@
 const todoInput = document.querySelector("#todo");
-const ol = document.querySelector("#ol");
+const ol = document.querySelector("ol");
 
 const arr [];
 
