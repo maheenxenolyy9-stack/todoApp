@@ -1,7 +1,7 @@
 const todoInput = document.querySelector("#todo");
 const ol = document.querySelector("ol")
 
-const arr = [todoApp];
+const arr = [];
 
 function renderTodo (){
     ol.innerHTML ="";
